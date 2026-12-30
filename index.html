@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSI · Computer Systems Information</title>
+<meta name="description" content="CSI, Computer Systems Information: our research, people, and news.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="CSI, Computer Systems Information, home">
+      <svg class="logo" viewBox="0 0 137 40" aria-hidden="true" focusable="false"><path d="M0 0h16v16H0zM0 24h16v16H0zM24 24h16v16H24zM6 16h4v8H6zM16 30h8v4h-8z" fill="currentColor"/><g transform="translate(54 0)" fill="none" stroke="currentColor" stroke-width="7.5"><path d="M31.5 9.2A16.25 16.25 0 1 0 31.5 30.800"/><path d="M63.5 11C62 6.400 58 3.750 53 3.750c-6 0-9.700 3.100-9.700 7.700 0 5 4 6.900 9.900 8.300 6.500 1.600 10.500 3.600 10.500 8.600 0 4.900-4 7.900-10.500 7.900-6 0-10.200-2.900-11.400-7.700"/><path d="M78 0v40"/></g></svg>
+      <span class="brand-name">Computer Systems<br>Information</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#people">People</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap hero">
+    <div>
+      <p class="eyebrow">CSI Research Lab</p>
+      <h1>Computer Systems Information</h1>
+      <p class="lead" id="intro-text"></p>
+      <p class="note" id="intro-note" data-noread></p>
+
+      <div class="reader" id="reader" role="group" aria-label="Read aloud" data-noread hidden>
+        <button type="button" class="button" id="read-play">
+          <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M2 7.500v5h3.500L10 16V4L5.500 7.500z" fill="currentColor"/><path d="M13 7a4 4 0 0 1 0 6M15.500 4.500a8 8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.800"/></svg>
+          <span id="read-label">Read this page</span>
+        </button>
+        <button type="button" class="button secondary" id="read-stop" hidden>Stop</button>
+        <label class="speed">Speed
+          <select id="read-speed">
+            <option value="0.75">0.75×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.25">1.25×</option>
+            <option value="1.5">1.5×</option>
+            <option value="2">2×</option>
+          </select>
+        </label>
+      </div>
+      <p class="note" id="read-status" role="status" data-noread></p>
+    </div>
+    <div id="team-photo" data-noread></div>
+  </div>
+  <noscript><p class="wrap notice">This page needs JavaScript to show the lab's news, people, and research.</p></noscript>
+
+  <div class="wrap">
+    <section id="news" class="news" aria-labelledby="news-title" tabindex="-1">
+      <div>
+        <h2 id="news-title">News</h2>
+        <p class="sub" id="news-note"></p>
+      </div>
+      <div id="news-list"></div>
+    </section>
+
+    <section id="people" aria-labelledby="people-title" tabindex="-1">
+      <h2 id="people-title">Our people</h2>
+      <p class="sub">Meet the researchers behind CSI. <span id="people-note"></span></p>
+      <div id="people-list"></div>
+    </section>
+
+    <section id="research" aria-labelledby="research-title" tabindex="-1">
+      <h2 id="research-title">Research</h2>
+      <p class="sub" id="research-note"></p>
+      <div id="research-list"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer" id="contact" tabindex="-1">
+  <div class="wrap">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 137 40" aria-hidden="true" focusable="false"><path d="M0 0h16v16H0zM0 24h16v16H0zM24 24h16v16H24zM6 16h4v8H6zM16 30h8v4h-8z" fill="currentColor"/><g transform="translate(54 0)" fill="none" stroke="currentColor" stroke-width="7.5"><path d="M31.5 9.2A16.25 16.25 0 1 0 31.5 30.800"/><path d="M63.5 11C62 6.400 58 3.750 53 3.750c-6 0-9.700 3.100-9.700 7.700 0 5 4 6.900 9.900 8.300 6.500 1.600 10.500 3.600 10.500 8.600 0 4.900-4 7.900-10.500 7.900-6 0-10.200-2.900-11.400-7.700"/><path d="M78 0v40"/></g></svg>
+      <span class="brand-name">Computer Systems<br>Information</span>
+    </div>
+    <div>
+      <h2>Contact</h2>
+      <p id="contact-email">Email address to be added</p>
+    </div>
+    <div class="footer-access">
+      <h2>Accessibility</h2>
+      <p>This site is designed for keyboard use, zoom, and screen readers. If something does not work for you, please tell the lab.</p>
+    </div>
+    <p id="preview-note"></p>
+  </div>
+</footer>
+
+<script src="content.js"></script>
+<script src="js/site.js"></script>
+<script src="js/read-aloud.js"></script>
+</body>
+</html>
